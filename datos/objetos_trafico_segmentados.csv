@@ -1,0 +1,13 @@
+BBox_ID,Ancho_Pixeles,Alto_Pixeles,Clase_Visual,Segmento,Accion_Recomendada
+OBJ-001,40,110,Peatón,2,Clasificar y monitorear automóviles particulares
+OBJ-002,45,120,Ciclista,2,Clasificar y monitorear automóviles particulares
+OBJ-003,38,105,Peatón,2,Clasificar y monitorear automóviles particulares
+OBJ-004,42,115,Peatón,2,Clasificar y monitorear automóviles particulares
+OBJ-005,320,210,Autobús,1,Identificar vehículos de carga pesada y autobuses
+OBJ-006,350,230,Tráiler,1,Identificar vehículos de carga pesada y autobuses
+OBJ-007,340,220,Camión,1,Identificar vehículos de carga pesada y autobuses
+OBJ-008,360,240,Autobús,1,Identificar vehículos de carga pesada y autobuses
+OBJ-009,140,110,Sedán,0,Detectar y monitorear peatones y ciclistas
+OBJ-010,155,125,SUV,0,Detectar y monitorear peatones y ciclistas
+OBJ-011,135,105,Compacto,0,Detectar y monitorear peatones y ciclistas
+OBJ-012,150,120,Sedán,0,Detectar y monitorear peatones y ciclistas

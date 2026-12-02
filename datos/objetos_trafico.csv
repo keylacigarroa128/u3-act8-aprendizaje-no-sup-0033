@@ -1,0 +1,13 @@
+BBox_ID,Ancho_Pixeles,Alto_Pixeles,Clase_Visual
+OBJ-001,40,110,Peatón
+OBJ-002,45,120,Ciclista
+OBJ-003,38,105,Peatón
+OBJ-004,42,115,Peatón
+OBJ-005,320,210,Autobús
+OBJ-006,350,230,Tráiler
+OBJ-007,340,220,Camión
+OBJ-008,360,240,Autobús
+OBJ-009,140,110,Sedán
+OBJ-010,155,125,SUV
+OBJ-011,135,105,Compacto
+OBJ-012,150,120,Sedán
